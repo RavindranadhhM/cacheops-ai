@@ -8,6 +8,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     app_env: str = "local"
+    allowed_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
     database_url: str = "postgresql://postgres:postgres@localhost:5432/cacheops"
     redis_url: str = "redis://localhost:6379"
     qdrant_url: str = "http://localhost:6333"

@@ -9,6 +9,8 @@ services:
     envVars:
       - key: APP_ENV
         value: production
+      - key: ALLOWED_ORIGINS
+        sync: false
       - key: DATABASE_URL
         sync: false
       - key: REDIS_URL
@@ -25,4 +27,3 @@ services:
         value: local
       - key: EMBEDDING_PROVIDER
         value: local
-

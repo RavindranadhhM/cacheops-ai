@@ -35,6 +35,13 @@ from app.services.ingestion import IngestionService, extract_upload_text
 from app.services.semantic_cache import SemanticCache
 from app.services.vector_index import VectorIndex, citation_from_result
 
+settings = get_settings()
+allowed_origins = [
+    origin.strip()
+    for origin in settings.allowed_origins.split(",")
+    if origin.strip()
+]
+
 
 app = FastAPI(
     title="CacheOps AI API",
@@ -44,13 +51,12 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-settings = get_settings()
 db = Database()
 embeddings = EmbeddingProvider()
 vector_index = VectorIndex(embeddings)
