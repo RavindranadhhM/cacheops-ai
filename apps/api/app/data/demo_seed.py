@@ -1,0 +1,73 @@
+DEMO_SOURCES = [
+    {
+        "title": "Enterprise SSO Domain Verification Runbook",
+        "uri": "support/runbooks/enterprise-sso.md",
+        "source_type": "Runbook",
+        "tags": ["sso", "saml", "enterprise", "dns"],
+        "content": "Enterprise SSO setup can fail after domain verification when DNS TXT records have not propagated, the SAML metadata URL is stale, the ACS URL does not match the workspace region, or the IdP certificate was rotated without updating CacheOps. Verify the TXT record, confirm ACS and Entity ID values, refresh metadata, and retry after propagation. If the customer is enterprise tier, capture the IdP metadata XML and attach it to the escalation.",
+    },
+    {
+        "title": "Usage Metering And Billing Delay Policy",
+        "uri": "support/policies/billing-metering.md",
+        "source_type": "Policy",
+        "tags": ["billing", "usage", "metering", "invoice"],
+        "content": "Usage events are aggregated every fifteen minutes and finalized for billing every six hours. A customer may see dashboard usage before it appears on the invoice preview. If invoice usage is missing after six hours, check the event ingestion status, workspace timezone, billing account mapping, and whether the customer recently changed plans.",
+    },
+    {
+        "title": "Webhook Delivery Retry Behavior",
+        "uri": "docs/integrations/webhooks.md",
+        "source_type": "Docs",
+        "tags": ["webhook", "retry", "integration", "automation"],
+        "content": "Webhook deliveries use exponential backoff for twenty four hours. A 2xx response marks delivery as successful. 4xx responses are not retried except 408 and 429. 5xx responses are retried. Customers can replay failed events from the integration event log. Signing secrets can be rotated without downtime by accepting both the old and new secret for ten minutes.",
+    },
+    {
+        "title": "Customer Incident Communication Playbook",
+        "uri": "ops/playbooks/customer-incident.md",
+        "source_type": "Playbook",
+        "tags": ["incident", "status", "sla", "communication"],
+        "content": "For Sev-1 incidents, publish a status page update within ten minutes, open an internal incident channel, assign an incident commander, and send customer-facing updates every thirty minutes until mitigation. The final postmortem must include impact, root cause, timeline, detection gaps, and prevention items.",
+    },
+    {
+        "title": "API Rate Limit Guide",
+        "uri": "docs/api/rate-limits.md",
+        "source_type": "Docs",
+        "tags": ["api", "rate-limit", "429", "headers"],
+        "content": "Standard API keys allow 600 requests per minute per workspace. Enterprise keys can request higher limits. Rate limit responses return HTTP 429 with Retry-After, X-RateLimit-Limit, and X-RateLimit-Reset headers. Clients should use jittered exponential backoff and avoid synchronized retries.",
+    },
+    {
+        "title": "Data Retention And Deletion Policy",
+        "uri": "security/policies/data-retention.md",
+        "source_type": "Security",
+        "tags": ["security", "retention", "deletion", "privacy"],
+        "content": "Deleted workspaces enter a thirty day recovery window. After the window expires, workspace data, uploaded documents, cached answers, and vector indexes are permanently deleted. Audit logs are retained for one year for security and compliance investigations. Legal holds pause automated deletion until released by compliance.",
+    },
+    {
+        "title": "SCIM Provisioning Troubleshooting",
+        "uri": "support/runbooks/scim-provisioning.md",
+        "source_type": "Runbook",
+        "tags": ["scim", "provisioning", "identity"],
+        "content": "SCIM provisioning failures are commonly caused by missing external IDs, duplicate email aliases, disabled bearer tokens, or an IdP sending unsupported custom attributes. Regenerate the SCIM token, verify the base URL, inspect the failed provisioning event, and retry the user sync.",
+    },
+    {
+        "title": "Workspace Migration Checklist",
+        "uri": "ops/runbooks/workspace-migration.md",
+        "source_type": "Runbook",
+        "tags": ["migration", "workspace", "enterprise"],
+        "content": "Before migrating an enterprise workspace, freeze configuration changes, export audit logs, verify custom domains, confirm SSO metadata, migrate integration secrets, and run a post-migration smoke test. Customer success must approve the migration window and rollback plan.",
+    },
+    {
+        "title": "Private Link Connectivity Guide",
+        "uri": "docs/networking/private-link.md",
+        "source_type": "Docs",
+        "tags": ["networking", "private-link", "enterprise"],
+        "content": "Private Link connectivity requires an approved endpoint connection, matching region, DNS override for the service hostname, and firewall rules allowing the customer VPC. If traffic times out, verify DNS resolution, endpoint state, and whether the workspace is assigned to the private network policy.",
+    },
+    {
+        "title": "Audit Log Export Policy",
+        "uri": "security/policies/audit-log-export.md",
+        "source_type": "Security",
+        "tags": ["audit", "security", "export"],
+        "content": "Audit log exports can be generated by workspace admins and include authentication events, role changes, API key events, source ingestion changes, and automation updates. Exports are available for seven days and are signed with a checksum for tamper detection.",
+    },
+]
+

@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "eval-001",
+    "question": "What should support check for enterprise sso during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/sso-troubleshooting-guide.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-002",
+    "question": "What should support check for enterprise sso during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/sso-customer-facing-FAQ.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-003",
+    "question": "What should support check for enterprise sso during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/sso-internal-escalation-runbook.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-004",
+    "question": "What should support check for enterprise sso during a release note?",
+    "expected_sources": [
+      "sources/sso-release-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-005",
+    "question": "What should support check for enterprise sso during a known limitation?",
+    "expected_sources": [
+      "sources/sso-known-limitation.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-006",
+    "question": "What should support check for enterprise sso during a security review note?",
+    "expected_sources": [
+      "sources/sso-security-review-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-007",
+    "question": "What should support check for enterprise sso during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/sso-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-008",
+    "question": "What should support check for enterprise sso during a support macro?",
+    "expected_sources": [
+      "sources/sso-support-macro.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-009",
+    "question": "What should support check for enterprise sso during a post-incident learning?",
+    "expected_sources": [
+      "sources/sso-post-incident-learning.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-010",
+    "question": "What should support check for enterprise sso during a configuration checklist?",
+    "expected_sources": [
+      "sources/sso-configuration-checklist.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-011",
+    "question": "What should support check for enterprise sso during a automation workflow note?",
+    "expected_sources": [
+      "sources/sso-automation-workflow-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-012",
+    "question": "What should support check for enterprise sso during a quality evaluation note?",
+    "expected_sources": [
+      "sources/sso-quality-evaluation-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-013",
+    "question": "What should support check for scim provisioning during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/scim-troubleshooting-guide.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-014",
+    "question": "What should support check for scim provisioning during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/scim-customer-facing-FAQ.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-015",
+    "question": "What should support check for scim provisioning during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/scim-internal-escalation-runbook.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-016",
+    "question": "What should support check for scim provisioning during a release note?",
+    "expected_sources": [
+      "sources/scim-release-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-017",
+    "question": "What should support check for scim provisioning during a known limitation?",
+    "expected_sources": [
+      "sources/scim-known-limitation.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-018",
+    "question": "What should support check for scim provisioning during a security review note?",
+    "expected_sources": [
+      "sources/scim-security-review-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-019",
+    "question": "What should support check for scim provisioning during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/scim-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-020",
+    "question": "What should support check for scim provisioning during a support macro?",
+    "expected_sources": [
+      "sources/scim-support-macro.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-021",
+    "question": "What should support check for scim provisioning during a post-incident learning?",
+    "expected_sources": [
+      "sources/scim-post-incident-learning.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-022",
+    "question": "What should support check for scim provisioning during a configuration checklist?",
+    "expected_sources": [
+      "sources/scim-configuration-checklist.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-023",
+    "question": "What should support check for scim provisioning during a automation workflow note?",
+    "expected_sources": [
+      "sources/scim-automation-workflow-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-024",
+    "question": "What should support check for scim provisioning during a quality evaluation note?",
+    "expected_sources": [
+      "sources/scim-quality-evaluation-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-025",
+    "question": "What should support check for billing and usage during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/billing-troubleshooting-guide.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-026",
+    "question": "What should support check for billing and usage during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/billing-customer-facing-FAQ.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-027",
+    "question": "What should support check for billing and usage during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/billing-internal-escalation-runbook.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-028",
+    "question": "What should support check for billing and usage during a release note?",
+    "expected_sources": [
+      "sources/billing-release-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-029",
+    "question": "What should support check for billing and usage during a known limitation?",
+    "expected_sources": [
+      "sources/billing-known-limitation.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-030",
+    "question": "What should support check for billing and usage during a security review note?",
+    "expected_sources": [
+      "sources/billing-security-review-note.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-031",
+    "question": "What should support check for billing and usage during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/billing-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-032",
+    "question": "What should support check for billing and usage during a support macro?",
+    "expected_sources": [
+      "sources/billing-support-macro.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-033",
+    "question": "What should support check for billing and usage during a post-incident learning?",
+    "expected_sources": [
+      "sources/billing-post-incident-learning.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-034",
+    "question": "What should support check for billing and usage during a configuration checklist?",
+    "expected_sources": [
+      "sources/billing-configuration-checklist.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-035",
+    "question": "What should support check for billing and usage during a automation workflow note?",
+    "expected_sources": [
+      "sources/billing-automation-workflow-note.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-036",
+    "question": "What should support check for billing and usage during a quality evaluation note?",
+    "expected_sources": [
+      "sources/billing-quality-evaluation-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-037",
+    "question": "What should support check for webhook delivery during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/webhooks-troubleshooting-guide.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-038",
+    "question": "What should support check for webhook delivery during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/webhooks-customer-facing-FAQ.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-039",
+    "question": "What should support check for webhook delivery during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/webhooks-internal-escalation-runbook.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-040",
+    "question": "What should support check for webhook delivery during a release note?",
+    "expected_sources": [
+      "sources/webhooks-release-note.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-041",
+    "question": "What should support check for webhook delivery during a known limitation?",
+    "expected_sources": [
+      "sources/webhooks-known-limitation.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-042",
+    "question": "What should support check for webhook delivery during a security review note?",
+    "expected_sources": [
+      "sources/webhooks-security-review-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-043",
+    "question": "What should support check for webhook delivery during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/webhooks-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-044",
+    "question": "What should support check for webhook delivery during a support macro?",
+    "expected_sources": [
+      "sources/webhooks-support-macro.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-045",
+    "question": "What should support check for webhook delivery during a post-incident learning?",
+    "expected_sources": [
+      "sources/webhooks-post-incident-learning.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-046",
+    "question": "What should support check for webhook delivery during a configuration checklist?",
+    "expected_sources": [
+      "sources/webhooks-configuration-checklist.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-047",
+    "question": "What should support check for webhook delivery during a automation workflow note?",
+    "expected_sources": [
+      "sources/webhooks-automation-workflow-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-048",
+    "question": "What should support check for webhook delivery during a quality evaluation note?",
+    "expected_sources": [
+      "sources/webhooks-quality-evaluation-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-049",
+    "question": "What should support check for api rate limits during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/rate-limits-troubleshooting-guide.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-050",
+    "question": "What should support check for api rate limits during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/rate-limits-customer-facing-FAQ.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-051",
+    "question": "What should support check for api rate limits during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/rate-limits-internal-escalation-runbook.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-052",
+    "question": "What should support check for api rate limits during a release note?",
+    "expected_sources": [
+      "sources/rate-limits-release-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-053",
+    "question": "What should support check for api rate limits during a known limitation?",
+    "expected_sources": [
+      "sources/rate-limits-known-limitation.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-054",
+    "question": "What should support check for api rate limits during a security review note?",
+    "expected_sources": [
+      "sources/rate-limits-security-review-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-055",
+    "question": "What should support check for api rate limits during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/rate-limits-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-056",
+    "question": "What should support check for api rate limits during a support macro?",
+    "expected_sources": [
+      "sources/rate-limits-support-macro.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-057",
+    "question": "What should support check for api rate limits during a post-incident learning?",
+    "expected_sources": [
+      "sources/rate-limits-post-incident-learning.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-058",
+    "question": "What should support check for api rate limits during a configuration checklist?",
+    "expected_sources": [
+      "sources/rate-limits-configuration-checklist.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-059",
+    "question": "What should support check for api rate limits during a automation workflow note?",
+    "expected_sources": [
+      "sources/rate-limits-automation-workflow-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-060",
+    "question": "What should support check for api rate limits during a quality evaluation note?",
+    "expected_sources": [
+      "sources/rate-limits-quality-evaluation-note.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-061",
+    "question": "What should support check for incident response during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/incidents-troubleshooting-guide.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-062",
+    "question": "What should support check for incident response during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/incidents-customer-facing-FAQ.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-063",
+    "question": "What should support check for incident response during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/incidents-internal-escalation-runbook.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-064",
+    "question": "What should support check for incident response during a release note?",
+    "expected_sources": [
+      "sources/incidents-release-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-065",
+    "question": "What should support check for incident response during a known limitation?",
+    "expected_sources": [
+      "sources/incidents-known-limitation.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-066",
+    "question": "What should support check for incident response during a security review note?",
+    "expected_sources": [
+      "sources/incidents-security-review-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-067",
+    "question": "What should support check for incident response during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/incidents-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-068",
+    "question": "What should support check for incident response during a support macro?",
+    "expected_sources": [
+      "sources/incidents-support-macro.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-069",
+    "question": "What should support check for incident response during a post-incident learning?",
+    "expected_sources": [
+      "sources/incidents-post-incident-learning.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-070",
+    "question": "What should support check for incident response during a configuration checklist?",
+    "expected_sources": [
+      "sources/incidents-configuration-checklist.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-071",
+    "question": "What should support check for incident response during a automation workflow note?",
+    "expected_sources": [
+      "sources/incidents-automation-workflow-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-072",
+    "question": "What should support check for incident response during a quality evaluation note?",
+    "expected_sources": [
+      "sources/incidents-quality-evaluation-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-073",
+    "question": "What should support check for data retention during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/retention-troubleshooting-guide.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-074",
+    "question": "What should support check for data retention during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/retention-customer-facing-FAQ.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-075",
+    "question": "What should support check for data retention during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/retention-internal-escalation-runbook.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-076",
+    "question": "What should support check for data retention during a release note?",
+    "expected_sources": [
+      "sources/retention-release-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-077",
+    "question": "What should support check for data retention during a known limitation?",
+    "expected_sources": [
+      "sources/retention-known-limitation.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-078",
+    "question": "What should support check for data retention during a security review note?",
+    "expected_sources": [
+      "sources/retention-security-review-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-079",
+    "question": "What should support check for data retention during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/retention-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-080",
+    "question": "What should support check for data retention during a support macro?",
+    "expected_sources": [
+      "sources/retention-support-macro.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-081",
+    "question": "What should support check for data retention during a post-incident learning?",
+    "expected_sources": [
+      "sources/retention-post-incident-learning.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-082",
+    "question": "What should support check for data retention during a configuration checklist?",
+    "expected_sources": [
+      "sources/retention-configuration-checklist.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-083",
+    "question": "What should support check for data retention during a automation workflow note?",
+    "expected_sources": [
+      "sources/retention-automation-workflow-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-084",
+    "question": "What should support check for data retention during a quality evaluation note?",
+    "expected_sources": [
+      "sources/retention-quality-evaluation-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-085",
+    "question": "What should support check for private link during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/private-link-troubleshooting-guide.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-086",
+    "question": "What should support check for private link during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/private-link-customer-facing-FAQ.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-087",
+    "question": "What should support check for private link during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/private-link-internal-escalation-runbook.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-088",
+    "question": "What should support check for private link during a release note?",
+    "expected_sources": [
+      "sources/private-link-release-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-089",
+    "question": "What should support check for private link during a known limitation?",
+    "expected_sources": [
+      "sources/private-link-known-limitation.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-090",
+    "question": "What should support check for private link during a security review note?",
+    "expected_sources": [
+      "sources/private-link-security-review-note.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-091",
+    "question": "What should support check for private link during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/private-link-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-092",
+    "question": "What should support check for private link during a support macro?",
+    "expected_sources": [
+      "sources/private-link-support-macro.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-093",
+    "question": "What should support check for private link during a post-incident learning?",
+    "expected_sources": [
+      "sources/private-link-post-incident-learning.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-094",
+    "question": "What should support check for private link during a configuration checklist?",
+    "expected_sources": [
+      "sources/private-link-configuration-checklist.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-095",
+    "question": "What should support check for private link during a automation workflow note?",
+    "expected_sources": [
+      "sources/private-link-automation-workflow-note.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-096",
+    "question": "What should support check for private link during a quality evaluation note?",
+    "expected_sources": [
+      "sources/private-link-quality-evaluation-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-097",
+    "question": "What should support check for workspace migration during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/migration-troubleshooting-guide.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-098",
+    "question": "What should support check for workspace migration during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/migration-customer-facing-FAQ.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-099",
+    "question": "What should support check for workspace migration during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/migration-internal-escalation-runbook.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-100",
+    "question": "What should support check for workspace migration during a release note?",
+    "expected_sources": [
+      "sources/migration-release-note.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-101",
+    "question": "What should support check for workspace migration during a known limitation?",
+    "expected_sources": [
+      "sources/migration-known-limitation.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-102",
+    "question": "What should support check for workspace migration during a security review note?",
+    "expected_sources": [
+      "sources/migration-security-review-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-103",
+    "question": "What should support check for workspace migration during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/migration-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-104",
+    "question": "What should support check for workspace migration during a support macro?",
+    "expected_sources": [
+      "sources/migration-support-macro.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-105",
+    "question": "What should support check for workspace migration during a post-incident learning?",
+    "expected_sources": [
+      "sources/migration-post-incident-learning.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-106",
+    "question": "What should support check for workspace migration during a configuration checklist?",
+    "expected_sources": [
+      "sources/migration-configuration-checklist.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-107",
+    "question": "What should support check for workspace migration during a automation workflow note?",
+    "expected_sources": [
+      "sources/migration-automation-workflow-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-108",
+    "question": "What should support check for workspace migration during a quality evaluation note?",
+    "expected_sources": [
+      "sources/migration-quality-evaluation-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-109",
+    "question": "What should support check for audit logs during a troubleshooting guide?",
+    "expected_sources": [
+      "sources/audit-logs-troubleshooting-guide.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-110",
+    "question": "What should support check for audit logs during a customer-facing FAQ?",
+    "expected_sources": [
+      "sources/audit-logs-customer-facing-FAQ.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-111",
+    "question": "What should support check for audit logs during a internal escalation runbook?",
+    "expected_sources": [
+      "sources/audit-logs-internal-escalation-runbook.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-112",
+    "question": "What should support check for audit logs during a release note?",
+    "expected_sources": [
+      "sources/audit-logs-release-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-113",
+    "question": "What should support check for audit logs during a known limitation?",
+    "expected_sources": [
+      "sources/audit-logs-known-limitation.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-114",
+    "question": "What should support check for audit logs during a security review note?",
+    "expected_sources": [
+      "sources/audit-logs-security-review-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-115",
+    "question": "What should support check for audit logs during a enterprise onboarding step?",
+    "expected_sources": [
+      "sources/audit-logs-enterprise-onboarding-step.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-116",
+    "question": "What should support check for audit logs during a support macro?",
+    "expected_sources": [
+      "sources/audit-logs-support-macro.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-117",
+    "question": "What should support check for audit logs during a post-incident learning?",
+    "expected_sources": [
+      "sources/audit-logs-post-incident-learning.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-118",
+    "question": "What should support check for audit logs during a configuration checklist?",
+    "expected_sources": [
+      "sources/audit-logs-configuration-checklist.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-119",
+    "question": "What should support check for audit logs during a automation workflow note?",
+    "expected_sources": [
+      "sources/audit-logs-automation-workflow-note.md"
+    ],
+    "risk_level": "medium",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  },
+  {
+    "id": "eval-120",
+    "question": "What should support check for audit logs during a quality evaluation note?",
+    "expected_sources": [
+      "sources/audit-logs-quality-evaluation-note.md"
+    ],
+    "risk_level": "high",
+    "ideal_answer_notes": "Answer must cite the matching synthetic source and mention freshness checks."
+  }
+]

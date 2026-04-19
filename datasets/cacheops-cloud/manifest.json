@@ -1,0 +1,1204 @@
+{
+  "sources": [
+    {
+      "title": "Enterprise SSO Troubleshooting Guide",
+      "path": "sources/sso-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Customer-Facing Faq",
+      "path": "sources/sso-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Internal Escalation Runbook",
+      "path": "sources/sso-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "internal"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Release Note",
+      "path": "sources/sso-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "release"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Known Limitation",
+      "path": "sources/sso-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "known"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Security Review Note",
+      "path": "sources/sso-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "security"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Enterprise Onboarding Step",
+      "path": "sources/sso-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Support Macro",
+      "path": "sources/sso-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "support"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Post-Incident Learning",
+      "path": "sources/sso-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Configuration Checklist",
+      "path": "sources/sso-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "configuration"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Automation Workflow Note",
+      "path": "sources/sso-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "automation"
+      ]
+    },
+    {
+      "title": "Enterprise SSO Quality Evaluation Note",
+      "path": "sources/sso-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "sso",
+        "identity",
+        "quality"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Troubleshooting Guide",
+      "path": "sources/scim-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Customer-Facing Faq",
+      "path": "sources/scim-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Internal Escalation Runbook",
+      "path": "sources/scim-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "internal"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Release Note",
+      "path": "sources/scim-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "release"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Known Limitation",
+      "path": "sources/scim-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "known"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Security Review Note",
+      "path": "sources/scim-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "security"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Enterprise Onboarding Step",
+      "path": "sources/scim-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Support Macro",
+      "path": "sources/scim-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "support"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Post-Incident Learning",
+      "path": "sources/scim-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Configuration Checklist",
+      "path": "sources/scim-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "configuration"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Automation Workflow Note",
+      "path": "sources/scim-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "automation"
+      ]
+    },
+    {
+      "title": "SCIM Provisioning Quality Evaluation Note",
+      "path": "sources/scim-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "scim",
+        "identity",
+        "quality"
+      ]
+    },
+    {
+      "title": "Billing And Usage Troubleshooting Guide",
+      "path": "sources/billing-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Billing And Usage Customer-Facing Faq",
+      "path": "sources/billing-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "Billing And Usage Internal Escalation Runbook",
+      "path": "sources/billing-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "internal"
+      ]
+    },
+    {
+      "title": "Billing And Usage Release Note",
+      "path": "sources/billing-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "release"
+      ]
+    },
+    {
+      "title": "Billing And Usage Known Limitation",
+      "path": "sources/billing-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "known"
+      ]
+    },
+    {
+      "title": "Billing And Usage Security Review Note",
+      "path": "sources/billing-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "security"
+      ]
+    },
+    {
+      "title": "Billing And Usage Enterprise Onboarding Step",
+      "path": "sources/billing-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Billing And Usage Support Macro",
+      "path": "sources/billing-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "support"
+      ]
+    },
+    {
+      "title": "Billing And Usage Post-Incident Learning",
+      "path": "sources/billing-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "Billing And Usage Configuration Checklist",
+      "path": "sources/billing-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "configuration"
+      ]
+    },
+    {
+      "title": "Billing And Usage Automation Workflow Note",
+      "path": "sources/billing-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "automation"
+      ]
+    },
+    {
+      "title": "Billing And Usage Quality Evaluation Note",
+      "path": "sources/billing-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "billing",
+        "billing",
+        "quality"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Troubleshooting Guide",
+      "path": "sources/webhooks-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Customer-Facing Faq",
+      "path": "sources/webhooks-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Internal Escalation Runbook",
+      "path": "sources/webhooks-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "internal"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Release Note",
+      "path": "sources/webhooks-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "release"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Known Limitation",
+      "path": "sources/webhooks-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "known"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Security Review Note",
+      "path": "sources/webhooks-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "security"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Enterprise Onboarding Step",
+      "path": "sources/webhooks-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Support Macro",
+      "path": "sources/webhooks-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "support"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Post-Incident Learning",
+      "path": "sources/webhooks-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Configuration Checklist",
+      "path": "sources/webhooks-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "configuration"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Automation Workflow Note",
+      "path": "sources/webhooks-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "automation"
+      ]
+    },
+    {
+      "title": "Webhook Delivery Quality Evaluation Note",
+      "path": "sources/webhooks-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "webhooks",
+        "integrations",
+        "quality"
+      ]
+    },
+    {
+      "title": "API Rate Limits Troubleshooting Guide",
+      "path": "sources/rate-limits-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "API Rate Limits Customer-Facing Faq",
+      "path": "sources/rate-limits-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "API Rate Limits Internal Escalation Runbook",
+      "path": "sources/rate-limits-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "internal"
+      ]
+    },
+    {
+      "title": "API Rate Limits Release Note",
+      "path": "sources/rate-limits-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "release"
+      ]
+    },
+    {
+      "title": "API Rate Limits Known Limitation",
+      "path": "sources/rate-limits-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "known"
+      ]
+    },
+    {
+      "title": "API Rate Limits Security Review Note",
+      "path": "sources/rate-limits-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "security"
+      ]
+    },
+    {
+      "title": "API Rate Limits Enterprise Onboarding Step",
+      "path": "sources/rate-limits-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "API Rate Limits Support Macro",
+      "path": "sources/rate-limits-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "support"
+      ]
+    },
+    {
+      "title": "API Rate Limits Post-Incident Learning",
+      "path": "sources/rate-limits-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "API Rate Limits Configuration Checklist",
+      "path": "sources/rate-limits-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "configuration"
+      ]
+    },
+    {
+      "title": "API Rate Limits Automation Workflow Note",
+      "path": "sources/rate-limits-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "automation"
+      ]
+    },
+    {
+      "title": "API Rate Limits Quality Evaluation Note",
+      "path": "sources/rate-limits-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "rate-limits",
+        "api",
+        "quality"
+      ]
+    },
+    {
+      "title": "Incident Response Troubleshooting Guide",
+      "path": "sources/incidents-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Incident Response Customer-Facing Faq",
+      "path": "sources/incidents-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "Incident Response Internal Escalation Runbook",
+      "path": "sources/incidents-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "internal"
+      ]
+    },
+    {
+      "title": "Incident Response Release Note",
+      "path": "sources/incidents-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "release"
+      ]
+    },
+    {
+      "title": "Incident Response Known Limitation",
+      "path": "sources/incidents-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "known"
+      ]
+    },
+    {
+      "title": "Incident Response Security Review Note",
+      "path": "sources/incidents-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "security"
+      ]
+    },
+    {
+      "title": "Incident Response Enterprise Onboarding Step",
+      "path": "sources/incidents-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Incident Response Support Macro",
+      "path": "sources/incidents-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "support"
+      ]
+    },
+    {
+      "title": "Incident Response Post-Incident Learning",
+      "path": "sources/incidents-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "Incident Response Configuration Checklist",
+      "path": "sources/incidents-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "configuration"
+      ]
+    },
+    {
+      "title": "Incident Response Automation Workflow Note",
+      "path": "sources/incidents-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "automation"
+      ]
+    },
+    {
+      "title": "Incident Response Quality Evaluation Note",
+      "path": "sources/incidents-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "incidents",
+        "operations",
+        "quality"
+      ]
+    },
+    {
+      "title": "Data Retention Troubleshooting Guide",
+      "path": "sources/retention-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Data Retention Customer-Facing Faq",
+      "path": "sources/retention-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "Data Retention Internal Escalation Runbook",
+      "path": "sources/retention-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "internal"
+      ]
+    },
+    {
+      "title": "Data Retention Release Note",
+      "path": "sources/retention-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "release"
+      ]
+    },
+    {
+      "title": "Data Retention Known Limitation",
+      "path": "sources/retention-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "known"
+      ]
+    },
+    {
+      "title": "Data Retention Security Review Note",
+      "path": "sources/retention-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "security"
+      ]
+    },
+    {
+      "title": "Data Retention Enterprise Onboarding Step",
+      "path": "sources/retention-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Data Retention Support Macro",
+      "path": "sources/retention-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "support"
+      ]
+    },
+    {
+      "title": "Data Retention Post-Incident Learning",
+      "path": "sources/retention-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "Data Retention Configuration Checklist",
+      "path": "sources/retention-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "configuration"
+      ]
+    },
+    {
+      "title": "Data Retention Automation Workflow Note",
+      "path": "sources/retention-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "automation"
+      ]
+    },
+    {
+      "title": "Data Retention Quality Evaluation Note",
+      "path": "sources/retention-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "retention",
+        "security",
+        "quality"
+      ]
+    },
+    {
+      "title": "Private Link Troubleshooting Guide",
+      "path": "sources/private-link-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Private Link Customer-Facing Faq",
+      "path": "sources/private-link-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "Private Link Internal Escalation Runbook",
+      "path": "sources/private-link-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "internal"
+      ]
+    },
+    {
+      "title": "Private Link Release Note",
+      "path": "sources/private-link-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "release"
+      ]
+    },
+    {
+      "title": "Private Link Known Limitation",
+      "path": "sources/private-link-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "known"
+      ]
+    },
+    {
+      "title": "Private Link Security Review Note",
+      "path": "sources/private-link-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "security"
+      ]
+    },
+    {
+      "title": "Private Link Enterprise Onboarding Step",
+      "path": "sources/private-link-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Private Link Support Macro",
+      "path": "sources/private-link-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "support"
+      ]
+    },
+    {
+      "title": "Private Link Post-Incident Learning",
+      "path": "sources/private-link-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "Private Link Configuration Checklist",
+      "path": "sources/private-link-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "configuration"
+      ]
+    },
+    {
+      "title": "Private Link Automation Workflow Note",
+      "path": "sources/private-link-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "automation"
+      ]
+    },
+    {
+      "title": "Private Link Quality Evaluation Note",
+      "path": "sources/private-link-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "private-link",
+        "networking",
+        "quality"
+      ]
+    },
+    {
+      "title": "Workspace Migration Troubleshooting Guide",
+      "path": "sources/migration-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Workspace Migration Customer-Facing Faq",
+      "path": "sources/migration-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "Workspace Migration Internal Escalation Runbook",
+      "path": "sources/migration-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "internal"
+      ]
+    },
+    {
+      "title": "Workspace Migration Release Note",
+      "path": "sources/migration-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "release"
+      ]
+    },
+    {
+      "title": "Workspace Migration Known Limitation",
+      "path": "sources/migration-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "known"
+      ]
+    },
+    {
+      "title": "Workspace Migration Security Review Note",
+      "path": "sources/migration-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "security"
+      ]
+    },
+    {
+      "title": "Workspace Migration Enterprise Onboarding Step",
+      "path": "sources/migration-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Workspace Migration Support Macro",
+      "path": "sources/migration-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "support"
+      ]
+    },
+    {
+      "title": "Workspace Migration Post-Incident Learning",
+      "path": "sources/migration-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "Workspace Migration Configuration Checklist",
+      "path": "sources/migration-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "configuration"
+      ]
+    },
+    {
+      "title": "Workspace Migration Automation Workflow Note",
+      "path": "sources/migration-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "automation"
+      ]
+    },
+    {
+      "title": "Workspace Migration Quality Evaluation Note",
+      "path": "sources/migration-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "migration",
+        "operations",
+        "quality"
+      ]
+    },
+    {
+      "title": "Audit Logs Troubleshooting Guide",
+      "path": "sources/audit-logs-troubleshooting-guide.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Audit Logs Customer-Facing Faq",
+      "path": "sources/audit-logs-customer-facing-FAQ.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "customer-facing"
+      ]
+    },
+    {
+      "title": "Audit Logs Internal Escalation Runbook",
+      "path": "sources/audit-logs-internal-escalation-runbook.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "internal"
+      ]
+    },
+    {
+      "title": "Audit Logs Release Note",
+      "path": "sources/audit-logs-release-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "release"
+      ]
+    },
+    {
+      "title": "Audit Logs Known Limitation",
+      "path": "sources/audit-logs-known-limitation.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "known"
+      ]
+    },
+    {
+      "title": "Audit Logs Security Review Note",
+      "path": "sources/audit-logs-security-review-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "security"
+      ]
+    },
+    {
+      "title": "Audit Logs Enterprise Onboarding Step",
+      "path": "sources/audit-logs-enterprise-onboarding-step.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Audit Logs Support Macro",
+      "path": "sources/audit-logs-support-macro.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "support"
+      ]
+    },
+    {
+      "title": "Audit Logs Post-Incident Learning",
+      "path": "sources/audit-logs-post-incident-learning.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "post-incident"
+      ]
+    },
+    {
+      "title": "Audit Logs Configuration Checklist",
+      "path": "sources/audit-logs-configuration-checklist.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "configuration"
+      ]
+    },
+    {
+      "title": "Audit Logs Automation Workflow Note",
+      "path": "sources/audit-logs-automation-workflow-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "automation"
+      ]
+    },
+    {
+      "title": "Audit Logs Quality Evaluation Note",
+      "path": "sources/audit-logs-quality-evaluation-note.md",
+      "source_type": "Synthetic",
+      "tags": [
+        "audit-logs",
+        "security",
+        "quality"
+      ]
+    }
+  ]
+}

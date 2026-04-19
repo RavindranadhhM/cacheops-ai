@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: cacheops-api
+Version: 0.1.0
+Summary: RAG knowledge operations API with semantic caching
+Requires-Python: >=3.9
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: beautifulsoup4>=4.12.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: PyJWT[crypto]>=2.9.0
+Requires-Dist: psycopg[binary]>=3.2.0
+Requires-Dist: pypdf>=5.0.0
+Requires-Dist: uvicorn[standard]>=0.30.0
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: qdrant-client>=1.12.0
+Requires-Dist: redis>=5.0.0
+Requires-Dist: pydantic>=2.8.0
+Requires-Dist: pydantic-settings>=2.4.0
+Provides-Extra: dev
+Requires-Dist: httpx>=0.27.0; extra == "dev"
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: ruff>=0.6.0; extra == "dev"
+Requires-Dist: mypy>=1.11.0; extra == "dev"
